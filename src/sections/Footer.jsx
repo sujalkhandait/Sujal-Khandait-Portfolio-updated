@@ -7,16 +7,25 @@ const Footer = () => {
         <div className="flex flex-col justify-center">
           <p>Terms & Conditions</p>
         </div>
+
         <div className="socials">
           {socialImgs.map((socialImg, index) => (
             <div key={index} className="icon">
-              <img src={socialImg.imgPath} alt="social icon" />
+              <a
+                href={socialImg.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={socialImg.name}
+              >
+                <img src={socialImg.imgPath} alt={socialImg.name} />
+              </a>
             </div>
           ))}
         </div>
+
         <div className="flex flex-col justify-center">
           <p className="text-center md:text-end">
-            © {new Date().getFullYear()} Adrian Hajdin. All rights reserved.
+            © {new Date().getFullYear()} Sujal Khandait. All rights reserved.
           </p>
         </div>
       </div>

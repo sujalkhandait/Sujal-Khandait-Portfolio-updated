@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 
 import { navLinks } from "../constants";
+import { contain, cover } from "three/src/extras/TextureUtils.js";
 
 const NavBar = () => {
   // track if the user has scrolled down the page
@@ -26,7 +27,7 @@ const NavBar = () => {
     <header className={`navbar ${scrolled ? "scrolled" : "not-scrolled"}`}>
       <div className="inner">
         <a href="#hero" className="logo">
-          Adrian JSM
+          SUJAL KHANDAIT
         </a>
 
         <nav className="desktop">
@@ -50,6 +51,6 @@ const NavBar = () => {
       </div>
     </header>
   );
-}
+};
 
 export default NavBar;

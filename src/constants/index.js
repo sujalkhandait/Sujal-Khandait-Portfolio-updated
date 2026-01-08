@@ -1,10 +1,10 @@
 const navLinks = [
   {
-    name: "Work",
+    name: "Projects",
     link: "#work",
   },
   {
-    name: "Experience",
+    name: "Journey",
     link: "#experience",
   },
   {
@@ -12,7 +12,7 @@ const navLinks = [
     link: "#skills",
   },
   {
-    name: "Testimonials",
+    name: "Experience",
     link: "#testimonials",
   },
 ];
@@ -29,63 +29,48 @@ const words = [
 ];
 
 const counterItems = [
-  { value: 15, suffix: "+", label: "Years of Experience" },
-  { value: 200, suffix: "+", label: "Satisfied Clients" },
-  { value: 108, suffix: "+", label: "Completed Projects" },
-  { value: 90, suffix: "%", label: "Client Retention Rate" },
+  { value: 7, suffix: "+", label: "Complete Projects" },
+  { value: 200, suffix: "+", label: "DSA Questions" },
+  { value: 2000, suffix: "+", label: "Linkdin connections" },
+  { value: 8.5, suffix: "+", label: "C .G . P .A ." },
 ];
 
 const logoIconsList = [
   {
-    imgPath: "/images/logos/company-logo-1.png",
+    imgPath: "/logos/infosys.png",
   },
   {
-    imgPath: "/images/logos/company-logo-2.png",
+    imgPath: "/logos/LNCT-Logo.png",
   },
   {
-    imgPath: "/images/logos/company-logo-3.png",
+    imgPath: "/logos/logo.png",
   },
   {
-    imgPath: "/images/logos/company-logo-4.png",
+    imgPath: "/logos/netacad_logo_black.svg",
   },
   {
-    imgPath: "/images/logos/company-logo-5.png",
+    imgPath: "/logos/trailhead.svg",
   },
   {
-    imgPath: "/images/logos/company-logo-6.png",
+    imgPath: "/logos/UptoSkills.webp",
   },
   {
-    imgPath: "/images/logos/company-logo-7.png",
+    imgPath: "/logos/infosys.png",
   },
   {
-    imgPath: "/images/logos/company-logo-8.png",
+    imgPath: "/logos/LNCT-Logo.png",
   },
   {
-    imgPath: "/images/logos/company-logo-9.png",
+    imgPath: "/logos/logo.png",
   },
   {
-    imgPath: "/images/logos/company-logo-10.png",
+    imgPath: "/logos/netacad_logo_black.svg",
   },
   {
-    imgPath: "/images/logos/company-logo-11.png",
-  },
-];
-
-const abilities = [
-  {
-    imgPath: "/images/seo.png",
-    title: "Quality Focus",
-    desc: "Delivering high-quality results while maintaining attention to every detail.",
+    imgPath: "/logos/trailhead.svg",
   },
   {
-    imgPath: "/images/chat.png",
-    title: "Reliable Communication",
-    desc: "Keeping you updated at every step to ensure transparency and clarity.",
-  },
-  {
-    imgPath: "/images/time.png",
-    title: "On-Time Delivery",
-    desc: "Making sure projects are completed on schedule, with quality & attention to detail.",
+    imgPath: "/logos/UptoSkills.webp",
   },
 ];
 
@@ -112,74 +97,80 @@ const techStackImgs = [
   },
 ];
 
+const abilities = [
+  {
+    imgPath: "/images/seo.png",
+    title: "Leadership",
+    desc: "Proven team leader and public speaker with experience in hosting and anchoring events, leading teams, and excelling in debates and formal discussions.",
+  },
+  {
+    imgPath: "/images/chat.png",
+    title: "Web Developer",
+    desc: "Full-stack web developer with hands-on experience in building and deploying multiple scalable, user-centric web applications using modern technologies.",
+  },
+  {
+    imgPath: "/images/time.png",
+    title: "Problem Solver",
+    desc: "Strong problem solver with a solid foundation in DSA and core computer science concepts, focused on writing efficient, optimized, and logical solutions.",
+  },
+];
+
 const techStackIcons = [
-  {
-    name: "React Developer",
-    modelPath: "/models/react_logo-transformed.glb",
-    scale: 1,
-    rotation: [0, 0, 0],
-  },
-  {
-    name: "Python Developer",
-    modelPath: "/models/python-transformed.glb",
-    scale: 0.8,
-    rotation: [0, 0, 0],
-  },
-  {
-    name: "Backend Developer",
-    modelPath: "/models/node-transformed.glb",
-    scale: 5,
-    rotation: [0, -Math.PI / 2, 0],
-  },
-  {
-    name: "Interactive Developer",
-    modelPath: "/models/three.js-transformed.glb",
-    scale: 0.05,
-    rotation: [0, 0, 0],
-  },
-  {
-    name: "Project Manager",
-    modelPath: "/models/git-svg-transformed.glb",
-    scale: 0.05,
-    rotation: [0, -Math.PI / 4, 0],
-  },
+  { name: "React.js", imgPath: "/tech-logos/library.png" },
+  { name: "Node.js", imgPath: "/tech-logos/nodejs.png" },
+  { name: "MongoDB", imgPath: "/tech-logos/MongoDB.png" },
+  { name: "JavaScript", imgPath: "/tech-logos/js.png" },
+  { name: "Python", imgPath: "/tech-logos/python.png" },
+  { name: "C++", imgPath: "/tech-logos/c-.png" },
+  { name: "Java", imgPath: "/tech-logos/java.png" },
+  { name: "HTML", imgPath: "/tech-logos/html.png" },
+  { name: "CSS", imgPath: "/tech-logos/css-3.png" },
+  { name: "Git/GitHub", imgPath: "/tech-logos/github.png" },
 ];
 
 const expCards = [
   {
-    review: "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-    imgPath: "/images/exp1.png",
-    logoPath: "/images/logo1.png",
-    title: "Frontend Developer",
-    date: "January 2023 - Present",
+    imgPath: "/my-images/coding.jpg",
+    logoPath: "/images/download.png",
+    title: "Frontend Developer (Learning & Projects)",
+    date: "2023",
     responsibilities: [
-      "Developed and maintained user-facing features for the Hostinger website.",
-      "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-      "Optimized web applications for maximum speed and scalability.",
+      "Built multiple frontend projects including Weather App, Amazon Clone, and Tic Tac Toe.",
+      "Strengthened core concepts of HTML, CSS, JavaScript, and modern frontend practices.",
+      "Focused on responsive design, clean UI, and performance optimization.",
     ],
   },
   {
-    review: "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-    imgPath: "/images/exp2.png",
-    logoPath: "/images/logo2.png",
-    title: "Full Stack Developer",
-    date: "June 2020 - December 2023",
+    imgPath: "/my-images/hac-to-hire-p.jpeg",
+    logoPath: "/images/download.png",
+    title: "Frontend Developer – Hackathon Projects",
+    date: "2024",
     responsibilities: [
-      "Led the development of Docker's web applications, focusing on scalability.",
-      "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-      "Contributed to open-source projects that were used with the Docker ecosystem.",
+      "Worked as a Frontend Developer in an inter-college hackathon project.",
+      "Built UI for an AI-based Learning & Attendance Management System.",
+      "Collaborated with backend and AI teams to integrate real-time data flows.",
     ],
   },
   {
-    review: "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-    imgPath: "/images/exp3.png",
-    logoPath: "/images/logo3.png",
-    title: "React Native Developer",
-    date: "March 2019 - May 2020",
+    imgPath: " /my-images/youth-parliament.png",
+    logoPath: "/images/download.png",
+    title: "Team Lead & Full Stack Developer",
+    date: "2025",
     responsibilities: [
-      "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-      "Improved app performance and user experience through code optimization and testing.",
-      "Coordinated with the product team to implement features based on feedback.",
+      "Led a team in SIH 2025 and cleared the internal hackathon round.",
+      "Built a Smart Tourist Safety Monitoring System using MERN, AI, blockchain, and geofencing.",
+      "Won Best Pitch & Presentation award at Hack-to-Hire competition.",
+    ],
+  },
+  {
+    imgPath: "/my-images/SIH-p.jpeg",
+    logoPath: "/images/download.png",
+    title: "MERN + AI Intern & ML Practitioner",
+    date: "2026",
+    responsibilities: [
+      "Intern at UpToSkills in MERN + AI domain, working as a team lead.",
+      "Learned Machine Learning fundamentals and trained models using Logistic Regression.",
+      "Built a full-fledged Mental Wellbeing Companion with AI-driven insights.",
     ],
   },
 ];
@@ -198,68 +189,105 @@ const expLogos = [
     imgPath: "/images/logo3.png",
   },
 ];
-
 const testimonials = [
   {
-    name: "Esther Howard",
-    mentions: "@estherhoward",
+    name: "Parade Sergeant",
+    mentions: "Leadership · Discipline",
     review:
-      "I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-    imgPath: "/images/client1.png",
+      "Led the school parade with discipline, responsibility, and command.",
+    imgPath: "/my-images/parade-1.jpg",
+    photoTitle: "Corolla Public School",
   },
   {
-    name: "Wade Warren",
-    mentions: "@wadewarren",
+    name: "Annual Function Host",
+    mentions: "Public Speaking · Event Hosting",
     review:
-      "Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-    imgPath: "/images/client3.png",
+      "Anchored the annual cultural function with confidence and clarity.",
+    imgPath: "/my-images/annual-func.jpg",
+    photoTitle: "School Cultural Fest",
   },
   {
-    name: "Guy Hawkins",
-    mentions: "@guyhawkins",
-    review:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    imgPath: "/images/client2.png",
+    name: "Teacher’s Day Host & Organizer",
+    mentions: "Communication · Stage Presence",
+    review: "Hosted the official Teacher’s Day ceremony professionally.",
+    imgPath: "/my-images/teachers-day.jpg",
+    photoTitle: "Official School Event",
   },
   {
-    name: "Marvin McKinney",
-    mentions: "@marvinmckinney",
-    review:
-      "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
-    imgPath: "/images/client5.png",
+    name: "Debate Champion",
+    mentions: "Critical Thinking · Argumentation",
+    review: "Won debate competitions through logical arguments and persuasion.",
+    imgPath: "/my-images/debate (2).jpeg",
+    photoTitle: "School / College Debate",
   },
   {
-    name: "Floyd Miles",
-    mentions: "@floydmiles",
+    name: "Youth Parliament Winner",
+    mentions: "Policy Analysis · Oratory Skills",
     review:
-      "Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
-    imgPath: "/images/client4.png",
+      "Recognized for legislative discussion and structured argumentation.",
+    imgPath: "/my-images/youth-parliament-rai-awad.jpg",
+    photoTitle: "College Youth Parliament",
   },
   {
-    name: "Albert Flores",
-    mentions: "@albertflores",
+    name: "SIH Team Lead",
+    mentions: "Team Leadership · Problem Solving",
+    review: "Led a Smart India Hackathon team from ideation to execution.",
+    imgPath: "/my-images/SIH-p.jpeg",
+    photoTitle: "Smart India Hackathon",
+  },
+  {
+    name: "UpToSkills Team Lead",
+    mentions: "Mentorship · Team Coordination",
+    review: "Guided team members and ensured collaborative task completion.",
+    imgPath: "/my-images/coding.jpg",
+    photoTitle: "UpToSkills Internship",
+  },
+  {
+    name: "Hackathon Winner",
+    mentions: "Mentorship · Team Coordination",
+    review: "Guided team members and ensured collaborative task completion.",
+    imgPath: "/my-images/hac-to-hire-p.jpeg",
+    photoTitle: "Hack-To-Hire",
+  },
+  {
+    name: "Event-Manager",
+    mentions: "MysticInk· (Literature Club)",
     review:
-      "Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-    imgPath: "/images/client6.png",
+      "Guided Club Members and ensured Succesfull Organisation & Management of Literature Event.",
+    imgPath: "/my-images/mystic-ink-club.jpg",
+    photoTitle: "Hack-To-Hire",
   },
 ];
-
 const socialImgs = [
   {
-    name: "insta",
-    imgPath: "/images/insta.png",
+    name: "Github",
+    imgPath: "/tech-logos/github.png",
+    link: "https://github.com/sujalkhandait",
   },
   {
-    name: "fb",
-    imgPath: "/images/fb.png",
+    name: "LinkedIn",
+    imgPath: "/contact-img/linkedin.png",
+    link: "https://www.linkedin.com/in/sujal-khandait",
   },
   {
-    name: "x",
-    imgPath: "/images/x.png",
+    name: "X",
+    imgPath: "/contact-img/twitter.png",
+    link: "https://x.com/SKhandait46599",
   },
   {
-    name: "linkedin",
-    imgPath: "/images/linkedin.png",
+    name: "Email",
+    imgPath: "/contact-img/gmail.png",
+    link: "mailto:sujalkhandait21@gmail.com",
+  },
+  {
+    name: "LeetCode",
+    imgPath: "/contact-img/icons8-leetcode-24.png",
+    link: "https://leetcode.com/u/Sujal_Khandait/",
+  },
+  {
+    name: "Codolio",
+    imgPath: "/contact-img/codolio.svg",
+    link: "https://codolio.com/profile/Sujal_Khandait",
   },
 ];
 

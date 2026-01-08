@@ -49,16 +49,20 @@ const AppShowcase = () => {
         <div className="showcaselayout">
           <div ref={rydeRef} className="first-project-wrapper">
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
+              <img
+                src="/images/project1.png"
+                alt="Smart Tourist Monitoring System"
+              />
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
+                RakshaSetu--Smart Tourist Monitoring System - Complete Ecosystem
+                For Tourist Safety
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
+                An app built with MERN, Machine Learning Models(unsupervised
+                learning),Blockchain for tamper proof data & Geofencing for
+                Real-Time Live Updates.
               </p>
             </div>
           </div>
@@ -66,19 +70,16 @@ const AppShowcase = () => {
           <div className="project-list-wrapper overflow-hidden">
             <div className="project" ref={libraryRef}>
               <div className="image-wrapper bg-[#FFEFDB]">
-                <img
-                  src="/images/project2.png"
-                  alt="Library Management Platform"
-                />
+                <img src="/images/project2.png" alt="AI-tutor" />
               </div>
-              <h2>The Library Management Platform</h2>
+              <h2>AI Learning Plateform -built using mern +ML models</h2>
             </div>
 
             <div className="project" ref={ycDirectoryRef}>
               <div className="image-wrapper bg-[#FFE7EB]">
                 <img src="/images/project3.png" alt="YC Directory App" />
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>MindWell-a mental Wellbeing Companion for Stressfree Life</h2>
             </div>
           </div>
         </div>
